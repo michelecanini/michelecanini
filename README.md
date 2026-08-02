@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" alt="Michele Canini — Full-Stack Developer, building in the open" width="830">
+  <img src="images/banner-light.svg" alt="Michele Canini - AI Developer &amp; Open-Source Builder | Flutter Developer" width="830">
 </picture>
 
 <br/><br/>
