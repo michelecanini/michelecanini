@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" alt="Michele Canini - AI Developer &amp; Open-Source Builder | Flutter Developer" width="830">
+  <img src="images/banner-light.svg" alt="Michele Canini - Full-Stack AI Developer &amp; Open-Source Builder | Flutter Developer" width="830">
 </picture>
 
 <br/><br/>
@@ -14,7 +14,7 @@
 <a href="https://github.com/openstarterkit/nextjs-saas-starter-kit">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/openstarterkit-card-dark.svg">
-    <img src="images/openstarterkit-card-light.svg" alt="OpenStarterKit — free and open-source Next.js SaaS starter kit" width="830">
+    <img src="images/openstarterkit-card-light.svg" alt="OpenStarterKit: free and open-source Next.js SaaS starter kit" width="830">
   </picture>
 </a>
 
