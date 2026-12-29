@@ -26,9 +26,3 @@ Tried it and got stuck somewhere? [Open an issue](https://github.com/openstarter
 ## Also worked with
 
 JavaScript, Vue, PHP, Laravel, Ruby on Rails, Python, Flutter, MySQL, Linux.
-
-## Contact
-
-- 🌐 Portfolio: [michelecanini.dev](https://michelecanini.dev/)
-- 💼 LinkedIn: [Michele Canini](https://www.linkedin.com/in/michele-canini-1a71b2134/)
-- 💬 X: [@MicheleC1447](https://x.com/MicheleC1447)
