@@ -5,10 +5,6 @@
       <stop stop-color="#0A0F1E"/>
       <stop offset="1" stop-color="#111A33"/>
     </linearGradient>
-    <linearGradient id="mono" x1="28" y1="41" x2="96" y2="109" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3B82F6"/>
-      <stop offset="1" stop-color="#8B5CF6"/>
-    </linearGradient>
     <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="40"/></filter>
   </defs>
   <g clip-path="url(#clip)">
@@ -16,8 +12,8 @@
     <circle cx="810" cy="0" r="100" fill="#3B82F6" opacity="0.12" filter="url(#soft)"/>
   </g>
   <rect x="0.5" y="0.5" width="829" height="149" rx="15.5" stroke="#26324D"/>
-  <rect x="28" y="41" width="68" height="68" rx="16" fill="url(#mono)"/>
-  <text x="62" y="83" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">OSK</text>
+  <rect x="28" y="41" width="68" height="68" rx="16" fill="#2563EB"/>
+  <path transform="translate(40 53) scale(1.8333)" d="M21.75 16.333V7.667a2.167 2.167 0 0 0 -1.083 -1.874l-7.583 -4.333a2.167 2.167 0 0 0 -2.167 0l-7.583 4.333A2.167 2.167 0 0 0 2.25 7.667v8.667a2.167 2.167 0 0 0 1.083 1.874l7.583 4.333a2.167 2.167 0 0 0 2.167 0l7.583 -4.333A2.167 2.167 0 0 0 21.75 16.333zM12 6.475l4.767 2.762v5.525L12 17.525l-4.767 -2.762v-5.525z" fill="#FFFFFF" fill-rule="evenodd"/>
   <text x="120" y="62" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#E8EDF7">OpenStarterKit</text>
   <text x="800" y="60" text-anchor="end" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7FB0FF">openstarterkit.dev &#8599;</text>
   <text x="120" y="88" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#90A2C0">Free &amp; open-source Next.js SaaS starter kit. Full payments included, no vendor lock-in.</text>

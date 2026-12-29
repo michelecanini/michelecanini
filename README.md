@@ -1,15 +1,16 @@
-<div align="center">
+# Hi, I'm Michele 👋
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img src="images/banner-light.svg" alt="Michele Canini - Full-Stack AI Developer &amp; Open-Source Builder | Flutter Developer" width="830">
-</picture>
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 
-<br/><br/>
+I'm a full-stack developer from Italy. I build and maintain OpenStarterKit, a free and open source Next.js starter kit.
 
-**I build open-source tools that help developers ship real SaaS products, fast.**
-
-<br/>
+## Featured project
 
 <a href="https://github.com/openstarterkit/nextjs-saas-starter-kit">
   <picture>
@@ -18,28 +19,16 @@
   </picture>
 </a>
 
-⭐ if it saves you time&nbsp;&nbsp;·&nbsp;&nbsp;☕ [if it saves you a lot](https://buymeacoffee.com/openstarterkit)
+⭐ if it saves you time · ☕ [if it saves you a lot](https://buymeacoffee.com/openstarterkit)
 
-<br/><br/>
+Tried it and got stuck somewhere? [Open an issue](https://github.com/openstarterkit/nextjs-saas-starter-kit/issues), it's the most useful thing you can send me.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Ctailwind%2Cprisma%2Cpostgres%2Cnodejs%2Cvercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,prisma,postgres,nodejs,vercel&theme=light" alt="Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Node.js, Vercel">
-</picture>
+## Also worked with
 
-<br/><br/>
+JavaScript, Vue, PHP, Laravel, Ruby on Rails, Python, Flutter, MySQL, Linux.
 
-<sub><b>Also worked with</b></sub>
+## Contact
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cvue%2Cphp%2Claravel%2Cruby%2Crails%2Cpython%2Cflutter%2Cdart%2Csass%2Cbootstrap%2Cmysql%2Cgit%2Clinux&perline=14&theme=dark">
-  <img src="https://skillicons.dev/icons?i=js,vue,php,laravel,ruby,rails,python,flutter,dart,sass,bootstrap,mysql,git,linux&perline=14&theme=light" alt="JavaScript, Vue, PHP, Laravel, Ruby, Rails, Python, Flutter, Dart, Sass, Bootstrap, MySQL, Git, Linux" width="574">
-</picture>
-
-<br/><br/>
-
-<a href="https://michelecanini.dev/"><img src="https://img.shields.io/badge/Portfolio-michelecanini.dev-2563EB?style=for-the-badge" alt="Portfolio"></a>&nbsp;
-<a href="https://www.linkedin.com/in/michele-canini-1a71b2134/"><img src="https://img.shields.io/badge/LinkedIn-Michele%20Canini-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;
-<a href="https://openstarterkit.dev"><img src="https://img.shields.io/badge/🚀-openstarterkit.dev-7C3AED?style=for-the-badge" alt="OpenStarterKit"></a>
-
-</div>
+- 🌐 Portfolio: [michelecanini.dev](https://michelecanini.dev/)
+- 💼 LinkedIn: [Michele Canini](https://www.linkedin.com/in/michele-canini-1a71b2134/)
+- 💬 X: [@MicheleC1447](https://x.com/MicheleC1447)
